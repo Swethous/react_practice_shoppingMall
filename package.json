@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "scripts": {
+    "run:client": "cd client && npm install && npm run dev",
+    "run:server": "cd server && yarn install && yarn start",
+    "run:both": "npm install && concurrently \"npm run run:server\" \"npm run run:client\""
+  }
+}
